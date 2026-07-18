@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+env/
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset (link in README, don't commit raw data)
+data/*.csv
+data/*.xlsx
+!data/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+
+# Power BI temp files
+*.pbix.bak
+~$*.pbix
